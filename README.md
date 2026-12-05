@@ -125,53 +125,76 @@ B.Tech in Computer Science Engineering, Lakireddy Balireddy College of Engineeri
 <a name="tools"></a>
 ### `ls ./tools`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,angular,go,nodejs,java,spring,graphql,postgres,redis,mongodb,aws,docker,kubernetes,githubactions,jest&perline=10&theme=dark">
-  <img alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Angular, Go, Node.js, Java, Spring Boot, GraphQL, PostgreSQL, Redis, MongoDB, AWS, Docker, Kubernetes, GitHub Actions, Jest" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,angular,go,nodejs,java,spring,graphql,postgres,redis,mongodb,aws,docker,kubernetes,githubactions,jest&perline=10&theme=light">
-</picture>
+<table>
+  <tr><td valign="top"><code>ai/</code></td><td>
+    <img alt="LLM integration" title="LLM integration" src="https://img.shields.io/badge/LLM%20integration-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2EzNzFmNyIgZD0iTTEyIDEuNWwyLjQgNi42IDYuNiAyLjQtNi42IDIuNEwxMiAxOS41bC0yLjQtNi42TDMgMTAuNWw2LjYtMi40ek0xOSAxNWwxIDIuOCAyLjggMS0yLjggMUwxOSAyMi42bC0xLTIuOC0yLjgtMSAyLjgtMXoiLz48L3N2Zz4%3D">
+    <img alt="RAG" title="RAG" src="https://img.shields.io/badge/RAG-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2EzNzFmNyIgZD0iTTEyIDEuNWwyLjQgNi42IDYuNiAyLjQtNi42IDIuNEwxMiAxOS41bC0yLjQtNi42TDMgMTAuNWw2LjYtMi40ek0xOSAxNWwxIDIuOCAyLjggMS0yLjggMUwxOSAyMi42bC0xLTIuOC0yLjgtMSAyLjgtMXoiLz48L3N2Zz4%3D">
+    <img alt="Streaming AI UI" title="Streaming AI UI" src="https://img.shields.io/badge/Streaming%20AI%20UI-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2EzNzFmNyIgZD0iTTEyIDEuNWwyLjQgNi42IDYuNiAyLjQtNi42IDIuNEwxMiAxOS41bC0yLjQtNi42TDMgMTAuNWw2LjYtMi40ek0xOSAxNWwxIDIuOCAyLjggMS0yLjggMUwxOSAyMi42bC0xLTIuOC0yLjgtMSAyLjgtMXoiLz48L3N2Zz4%3D">
+    <img alt="Claude" title="Claude" src="https://img.shields.io/badge/Claude-161b22?style=for-the-badge&logo=claude&logoColor=D97757">
+    <img alt="GitHub Copilot" title="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-161b22?style=for-the-badge&logo=githubcopilot&logoColor=ffffff">
+    <img alt="Cursor" title="Cursor" src="https://img.shields.io/badge/Cursor-161b22?style=for-the-badge&logo=cursor&logoColor=ffffff">
+  </td></tr>
+  <tr><td valign="top"><code>frontend/</code></td><td>
+    <img alt="React" title="React" src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB">
+    <img alt="Next.js" title="Next.js" src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=ffffff">
+    <img alt="TypeScript" title="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6">
+    <img alt="JavaScript" title="JavaScript" src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
+    <img alt="Redux Toolkit" title="Redux Toolkit" src="https://img.shields.io/badge/Redux%20Toolkit-161b22?style=for-the-badge&logo=redux&logoColor=764ABC">
+    <img alt="TanStack Query" title="TanStack Query" src="https://img.shields.io/badge/TanStack%20Query-161b22?style=for-the-badge&logo=reactquery&logoColor=FF4154">
+    <img alt="Tailwind CSS" title="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-161b22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4">
+    <img alt="HTML5" title="HTML5" src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26">
+    <img alt="CSS" title="CSS" src="https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css&logoColor=1572B6">
+    <img alt="Angular" title="Angular" src="https://img.shields.io/badge/Angular-161b22?style=for-the-badge&logo=angular&logoColor=DD0031">
+  </td></tr>
+  <tr><td valign="top"><code>backend/</code></td><td>
+    <img alt="Go" title="Go" src="https://img.shields.io/badge/Go-161b22?style=for-the-badge&logo=go&logoColor=00ADD8">
+    <img alt="Node.js" title="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E">
+    <img alt="Express" title="Express" src="https://img.shields.io/badge/Express-161b22?style=for-the-badge&logo=express&logoColor=ffffff">
+    <img alt="Java" title="Java" src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ffffff">
+    <img alt="Spring Boot" title="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F">
+    <img alt="GraphQL" title="GraphQL" src="https://img.shields.io/badge/GraphQL-161b22?style=for-the-badge&logo=graphql&logoColor=E10098">
+    <img alt="REST · BFF" title="REST · BFF" src="https://img.shields.io/badge/REST%20%C2%B7%20BFF-161b22?style=for-the-badge">
+    <img alt="OAuth2 / JWT" title="OAuth2 / JWT" src="https://img.shields.io/badge/OAuth2%20%2F%20JWT-161b22?style=for-the-badge">
+  </td></tr>
+  <tr><td valign="top"><code>data/</code></td><td>
+    <img alt="PostgreSQL" title="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1">
+    <img alt="Redis" title="Redis" src="https://img.shields.io/badge/Redis-161b22?style=for-the-badge&logo=redis&logoColor=FF4438">
+    <img alt="MongoDB" title="MongoDB" src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248">
+  </td></tr>
+  <tr><td valign="top"><code>cloud/</code></td><td>
+    <img alt="AWS" title="AWS" src="https://img.shields.io/badge/AWS-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTYuNSAxOWE0LjUgNC41IDAgMDEtLjctOC45NUE2IDYgMCAwMTE3LjQgOC42IDUgNSAwIDAxMTggMTl6Ii8%2BPC9zdmc%2B">
+    <img alt="Docker" title="Docker" src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED">
+    <img alt="Kubernetes" title="Kubernetes" src="https://img.shields.io/badge/Kubernetes-161b22?style=for-the-badge&logo=kubernetes&logoColor=326CE5">
+    <img alt="GitHub Actions" title="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-161b22?style=for-the-badge&logo=githubactions&logoColor=2088FF">
+    <img alt="Jenkins" title="Jenkins" src="https://img.shields.io/badge/Jenkins-161b22?style=for-the-badge&logo=jenkins&logoColor=D24939">
+    <img alt="Cloudflare Workers" title="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare%20Workers-161b22?style=for-the-badge&logo=cloudflareworkers&logoColor=F38020">
+  </td></tr>
+  <tr><td valign="top"><code>quality/</code></td><td>
+    <img alt="Jest" title="Jest" src="https://img.shields.io/badge/Jest-161b22?style=for-the-badge&logo=jest&logoColor=C21325">
+    <img alt="Testing Library" title="Testing Library" src="https://img.shields.io/badge/Testing%20Library-161b22?style=for-the-badge&logo=testinglibrary&logoColor=E33332">
+    <img alt="Storybook" title="Storybook" src="https://img.shields.io/badge/Storybook-161b22?style=for-the-badge&logo=storybook&logoColor=FF4785">
+    <img alt="Splunk" title="Splunk" src="https://img.shields.io/badge/Splunk-161b22?style=for-the-badge&logo=splunk&logoColor=ffffff">
+    <img alt="Lighthouse" title="Lighthouse" src="https://img.shields.io/badge/Lighthouse-161b22?style=for-the-badge&logo=lighthouse&logoColor=F44B21">
+  </td></tr>
+  <tr><td valign="top"><code>commerce/</code></td><td>
+    <img alt="Optimizely CMS 12" title="Optimizely CMS 12" src="https://img.shields.io/badge/Optimizely%20CMS%2012-161b22?style=for-the-badge">
+    <img alt="SAP" title="SAP" src="https://img.shields.io/badge/SAP-161b22?style=for-the-badge&logo=sap&logoColor=0FAAFF">
+    <img alt="Nx" title="Nx" src="https://img.shields.io/badge/Nx-161b22?style=for-the-badge&logo=nx&logoColor=ffffff">
+    <img alt="Jira" title="Jira" src="https://img.shields.io/badge/Jira-161b22?style=for-the-badge&logo=jira&logoColor=0052CC">
+  </td></tr>
+</table>
 
-<p>
-  <img alt="LLMs" src="https://img.shields.io/badge/LLMs-8957e5?style=flat-square&logo=openai&logoColor=white">
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-8957e5?style=flat-square">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-d97757?style=flat-square&logo=claude&logoColor=white">
-  <img alt="GitHub Copilot" src="https://img.shields.io/badge/Copilot-24292f?style=flat-square&logo=githubcopilot&logoColor=white">
-  <img alt="Cursor" src="https://img.shields.io/badge/Cursor-24292f?style=flat-square">
-</p>
-
-<details>
-<summary><code>ls -la ./tools</code> &nbsp;<sub>everything else</sub></summary>
-<br />
-
-| | |
-|---|---|
-| **AI** | LLM integration, RAG, streaming AI UI, Claude agentic workflows, GitHub Copilot, Cursor |
-| **Frontend** | React 19, Next.js, TypeScript, Angular, Redux Toolkit, TanStack Query, RxJS, Tailwind CSS |
-| **Backend** | Go, Node.js, Express, Java, Spring Boot, REST, GraphQL, microservices, BFF, HATEOAS, OAuth2/JWT |
-| **Data** | PostgreSQL, AWS RDS, SQL tuning, schema design, Redis, MongoDB |
-| **Cloud** | AWS (RDS, Lambda, S3), Docker, Kubernetes, Cloudflare Workers, GitHub Actions, Jenkins |
-| **Quality** | Jest, React Testing Library, JUnit, Mockito, Storybook, Lighthouse, Splunk, Adobe Analytics |
-| **Commerce** | Optimizely CMS 12, SAP order integration, NX monorepos |
-
-</details>
+<sub><code>also:</code> AWS Lambda, S3 and RDS · SQL tuning and schema design · HATEOAS · JUnit · Mockito · Adobe Analytics</sub>
 
 ### `cat awards.log`
 
 ```text
 [2026-11]  ★ Star Award, HD Supply      homepage release, code reviews, clearing launch bugs
 [cert]     GitHub Copilot Certified Developer
-[cert]     Next.js & React Performance Mastery
-[cert]     TypeScript Advanced Patterns
 ```
 
 <a name="activity"></a>
 ### `git log --graph`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=venupagadala&theme=github-dark-blue&hide_border=true&background=0D1117">
-    <img alt="Venu's GitHub contribution streak" src="https://streak-stats.demolab.com?user=venupagadala&hide_border=true">
-  </picture>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venupagadala/venupagadala/output/snake-dark.svg">
