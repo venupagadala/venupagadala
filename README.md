@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://venupagadala.github.io/Portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-venupagadala.github.io-1f6feb?style=flat-square&logo=githubpages&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/venu-pagadala-77ab3a251/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-venu--pagadala-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:venupagadala.ui@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-venupagadala.ui%40gmail.com-238636?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="mailto:venupagadala18@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-venupagadala18%40gmail.com-238636?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -201,4 +201,4 @@ B.Tech in Computer Science Engineering, Lakireddy Balireddy College of Engineeri
   <img alt="A snake eating Venu's GitHub contribution graph" src="https://raw.githubusercontent.com/venupagadala/venupagadala/output/snake-light.svg" width="100%">
 </picture>
 
-<p align="center"><sub><code>$ exit</code> · thanks for stopping by. If you're hiring, <a href="mailto:venupagadala.ui@gmail.com">say hello</a>.</sub></p>
+<p align="center"><sub><code>$ exit</code> · thanks for stopping by. If you're hiring, <a href="mailto:venupagadala18@gmail.com">say hello</a>.</sub></p>
